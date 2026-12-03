@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All About Animation</title>
+  <style>
+    /* * {
+      margin: 10px;
+      padding: 10px;
+    } */
+    .container {
+      background-color: aquamarine;
+      width: 80vw;
+      height: 70vh;
+    }
+
+    .box {
+      border: 2px solid black;
+      padding-bottom: 10px;
+      padding-left: 10px;
+      padding-right: 10px;
+      padding: 10px;
+      background-color: antiquewhite;
+      width: 100px;
+      height: 80px;
+      animation: AsifAnimation;
+      animation-duration: 5s;
+      animation-iteration-count: infinite;
+      animation-timing-function: ease-in-out;
+      animation-direction: alternate;
+
+    }
+
+    .box1 {
+      border: 2px solid black;
+      background-color: aqua;
+      width: 100px;
+      height: 80px;
+      margin: 10px;
+      padding: 10px;
+      /* animation: ASifAnimation 5s cubic-bezier() infinite alternate; */
+      animation: AsifAnimation 4s ease-in-out 0s infinite alternate,
+                 AsifAnimation2 4s alternate ;
+
+    }
+
+    @keyframes AsifAnimation {
+      from {}
+
+      to {
+        transform: translateX(1000px);
+      }
+
+    }
+    @keyframes AsifAnimation2 {
+      0%{
+        transform: rotate(100deg);
+
+      }
+      50%{
+        transform: rotate(200deg);
+      }
+      80%{
+        transform: rotate(300deg);
+      }
+      100%{
+        transform: rotate(360deg);
+
+      }
+    }
+
+    .img {
+      width: 100%;
+      height: 100%;
+      padding-right: 5px;
+      padding-left: 1px;
+      /* object-fit: cover; */
+      /* display: flex;
+      align-items: center;
+      justify-content: center; */
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="box">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4YDo-O5jGC3ZHn_PuqJ_hkWY0a68A2XmfyA&s" alt=""
+        class="img">
+    </div>
+    <div class="box1">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5Y01zQR_PKxLdYiiA4XZfNfxSgAAOFivoEw&s" alt=""
+        class="img">
+    </div>
+  </div>
+</body>
+
+</html>

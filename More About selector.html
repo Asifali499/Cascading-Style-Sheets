@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>More About Selector</title>
+  <style>
+    /* .boxes :first-child{
+      background-color: aqua; */
+     /* .box::first-line{
+        color: red; */
+      /* }  */
+    /* } */
+    .boxes *{
+      color: blue;
+      border: 2px solid black;
+    }
+    [data-color="mar"]{
+      padding: 30px;
+    }
+    .boxes :nth-child(even){
+      color: green;
+    }
+  </style>
+</head>
+<body>
+  <div class="boxes">
+    <div class="box">this is box under boxes Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sequi excepturi assumenda quo possimus totam iure autem asperiores nulla ad, rerum nemo. Sunt repellendus dolores corrupti ducimus eligendi eveniet obcaecati cupiditate! Saepe perspiciatis asperiores modi dolores delectus nostrum illo ut nesciunt ullam dignissimos facilis, ea, deleniti voluptate sequi eius quibusdam quae odit voluptatem accusantium, esse totam hic mollitia impedit dolor? Nostrum, voluptates placeat perferendis dolorum quidem, porro magnam repellendus a architecto nulla aperiam veritatis iure labore at quae repellat quasi reprehenderit repudiandae eligendi laborum praesentium sequi. Quis nemo hic, assumenda et ipsa quam eaque sapiente nesciunt placeat iusto delectus ex. Ab officia optio, accusantium dolorem veniam, hic iusto non inventore reprehenderit aliquid possimus dicta magnam, esse totam voluptas assumenda sapiente. Nisi ipsam nulla, exercitationem quia nihil impedit cumque nemo sint dolorum accusantium nam molestias beatae atque! Dolor illo doloremque, sint veritatis perspiciatis at repellendus ut possimus? Provident quo aliquam vel, voluptas sed, aut pariatur id eum fuga, error nulla tempore inventore corrupti. Laborum voluptas illo unde ex alias provident quas eos maiores, minima, dolore fugiat rem voluptatibus praesentium eum asperiores repellendus debitis velit reiciendis quibusdam modi ipsam odio minus? Et harum ad officia aperiam perspiciatis earum nobis veniam facilis hic mollitia.</div>
+    <div data-color="mar" class="box">this is box under boxes</div>
+    <div class="box">this is box under boxes</div>
+    <div class="box">this is box under boxes</div>
+    <div class="box">this is box under boxes</div>
+    <div class="box">this is box under boxes</div>
+    <div class="box">this is box under boxes</div>
+    <div class="box">this is box under boxes</div>
+  </div>
+</body>
+</html>

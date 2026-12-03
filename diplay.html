@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Display property</title>
+  <style>
+  *{
+    margin: 0;
+    padding: 0;
+  }
+
+    .box {
+      border : 2px solid rgb(38, 107, 204);
+      /* background-color: lightblue; */
+      display: inline-block;
+      width: 200px;
+      padding: 40px;
+      margin: 20px;
+    }
+
+      .box1 {
+        border : 2px solid rgb(38, 107, 204);
+        /* background-color: lightblue; */
+        /* display: none ; */
+        /* visibility: hidden; */
+        width: 200px;
+        padding: 40px;
+        margin: 20px;
+        display: flex;
+        justify-content: center;
+      }
+  </style>
+</head>
+
+<body>
+  <div class="box1">
+    I am a box Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odio maiores minus illo!aasd fdds fds
+  </div>
+
+  <div class="box">
+    I am a div element and it is a block-level element. It will start on a new line and take up the full width available.
+  </div>
+
+  <span>
+    It's is span element and it is an inline element. It will not start on a new line and only takes up as much width as necessary.
+  </span>
+</body>
+
+</html>

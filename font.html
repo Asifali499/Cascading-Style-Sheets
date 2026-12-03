@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>font</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Fjalla+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        p {
+            font-family: 'Roboto', sans-serif;
+            /* font-style: italic; */
+            font-weight: normal;
+            font-size: 40px;
+            font-weight: bold;
+            line-height: 1.5;
+            animation: rainbow 10s infinite linear;
+        }
+
+        @keyframes rainbow {
+            0% {
+                color: rgb(206, 99, 233);
+            }
+
+            20% {
+                color: rgb(109, 241, 99);
+            }
+
+            40% {
+                color: rgb(185, 67, 130);
+            }
+
+            60% {
+                color: rgb(62, 208, 215);
+            }
+
+            80% {
+                color: rgb(227, 17, 231);
+            }
+
+            100% {
+                color: rgb(175, 226, 183);
+            }
+        }
+        h1{
+            font-family: 'Fjalla One', sans-serif;
+            font-size: 50px;
+            color: rgb(69, 60, 69);
+            text-decoration: underline;
+            text-decoration-color:#c1dbce;
+            text-decoration-thickness: 5px;
+        }
+        h2{
+            text-indent: 600px;
+            color: rgb(84, 74, 234);
+            font-family: 'Fjalla One', sans-serif;
+        }
+        .font-example{
+            border: 2px solid rgb(172, 192, 19);
+            width: 75px;
+            text-overflow: ellipsis;
+            overflow: hidden;
+            text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+        }
+
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1>Font Example  Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime ducimus quia molestiae, ipsa excepturi officia at fuga. Quaerat, delectus culpa.</h1>
+    </div>
+
+    <div>
+        <h2>Font Example</h2>
+    </div>
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fuga, ex illo iste quos voluptate ad officiis a.
+            Fugiat atque labore facilis laborum minima! Adipisci, quasi sapiente in cum odio alias incidunt repellat
+            iste debitis. Magni qui perspiciatis, tempora, quam earum dolore animi dicta impedit debitis vero molestias
+            fugiat assumenda neque.</p>
+
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat accusantium ad eos ut iure sunt blanditiis reprehenderit labore sed? Reprehenderit dolorum voluptatibus maxime.</p>
+    </div>
+
+    <div><p class="font-example">Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio commodi vel sed exercitationem, tempore quia suscipit voluptates ullam iste recusandae ex nobis a!</p></div>
+</body>
+
+</html>

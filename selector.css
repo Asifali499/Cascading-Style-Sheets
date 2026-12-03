@@ -1,0 +1,29 @@
+div{
+    background-color: rgb(152, 173, 16);
+}
+.blue{
+    background-color: rgb(16, 173, 152);
+}
+#red{
+    background-color: #f36868;
+}
+div p{
+    color: yellow;
+    background-color: rgb(199, 76, 182);
+}
+
+/* universal selector{
+    background-color: rgb(255, 255, 255);
+} */
+
+* {
+    margin:auto;
+    padding: 10px;
+    background-color: rgba(200, 46, 92, 0.125);
+
+}
+
+/* pseudo selector */
+/* shift+alt+downarrow for new line copy and paste */
+/* alt+mouse touch for multi cursor */
+

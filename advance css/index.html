@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Transform</title>
+  <style>
+    /* * {
+      margin: 0;
+      padding: 0;
+    } */
+
+    .container {
+      height: 100vw;
+      width: 100vh;
+      border: 2px solid purple;
+
+    }
+
+    .box {
+      height: 50px;
+      width: 50px;
+      background-color: rgb(246, 80, 188);
+      border: 2px solid black;
+      transform: rotate(55deg);
+      transform-origin: -50% 50%;
+      /* transform: skewY(34deg); */
+      /* transform: translateY(-100%) skewY(40deg) translateX(45%); */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .box1 {
+      height: 50px;
+
+
+      width: 50px;
+      background-color: rgb(246, 80, 188);
+      border: 2px solid black;
+      /* transform: rotate(0.25turn); */
+      transform: translateY(100%) skewY(40deg) translateX(45%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .box2 {
+      height: 50px;
+      width: 50px;
+      background-color: rgb(246, 80, 188);
+      border: 2px solid black;
+      /* transform: rotate(0.25turn); */
+      transform: translateY(100%) skewX(40deg) translateX(45%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="box">laude faizy</div>
+    <div class="box1">more about </div>
+    <div class="box2">more transform </div>
+  </div>
+</body>
+
+</html>

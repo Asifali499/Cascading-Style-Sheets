@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All about grid</title>
+  <style>
+    .container{
+      border: 2px solid rgb(123, 230, 15);
+      display: grid;
+      grid-template-areas: "nav nav nav"
+                           "main empty aside"
+                           "footer footer footer";
+    row-gap: 10px;
+    column-gap: 10px;
+
+    }
+    .items{
+      border: 2px solid rgb(232, 13, 232);
+      height: 54px;
+   
+
+    }
+    .item1{
+      /* grid-column: 1/2;
+      grid-row:1/2; */
+      grid-area: nav;
+      background-color: lightseagreen;
+    }
+    .item2{
+      /* grid-column: 2/3;
+      grid-row: 1/2; */
+      grid-area: main;
+      background-color: lightcoral;
+    }
+    item3{
+      /* grid-column: 3/4;
+      grid-row: 1/2; */
+      grid-area: empty;
+      background-color: lightsteelblue;
+    }
+    .item4{
+      /* grid-column: 1/2;
+      grid-row: 1/2; */
+      grid-area: aside;
+      background-color: lightpink;
+    }
+    .item5{
+      /* grid-column: 2/3;
+      grid-row: 1/2; */
+      grid-area: footer;
+      background-color: lightyellow;
+    }
+    
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="items item1">1</div>
+    <div class="items item2">2</div>
+    <div class="items item3">3</div>
+    <div class="items item4">4</div>
+    <div class="items item5">5</div>
+    <!-- <div class="items item6">6</div> -->
+  </div>
+</body>
+</html>

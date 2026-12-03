@@ -1,0 +1,1 @@
+<img width="38" height="38" src="https://assets.oneweb.mercedes-benz.com/plugin/hp-assets/latest/images/brands/mercedes-benz/logo.svg" alt="Mercedes-benz Logo" class="hp-header-ssr__logo-image hp-header-ssr__logo-image--show">
